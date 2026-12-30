@@ -628,7 +628,7 @@
                         </tr>
                         <tr>
                             <td><strong>Phone Number</strong></td>
-                            <td>Adding members to groups</td>
+                            <td>Signing in, and connecting you to groups you were added to</td>
                             <td><span class="tag tag-optional">Optional</span></td>
                         </tr>
                         <tr>
@@ -641,6 +641,16 @@
                             <td>App customization (currency preference)</td>
                             <td><span class="tag tag-optional">Optional</span></td>
                         </tr>
+                        <tr>
+                            <td><strong>People You Add</strong></td>
+                            <td>Name, and phone number or email if you enter or pick one, so expenses can be split with them</td>
+                            <td><span class="tag tag-optional">Optional</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Reports You Send</strong></td>
+                            <td>Bug reports and feature requests, to fix problems and answer you</td>
+                            <td><span class="tag tag-optional">Optional</span></td>
+                        </tr>
                     </tbody>
                 </table>
 
@@ -651,15 +661,26 @@
                     <li><strong>Expense Groups:</strong> Names, descriptions, and settings you create</li>
                     <li><strong>Expenses:</strong> Titles, amounts, dates, merchants, and notes</li>
                     <li><strong>Expense Splits:</strong> How expenses are divided among participants</li>
-                    <li><strong>Scanned Receipts:</strong> Text extracted from bill images (processed locally, not stored on servers)</li>
+                    <li><strong>Settlements:</strong> Payments you record between group members. SmartSplit only records them, it never moves money</li>
+                    <li><strong>Scanned Receipts:</strong> The photo is read on your device and is not uploaded to our servers. The items and amounts you keep are saved as part of the expense</li>
                 </ul>
 
-                <h3>Automatically Collected</h3>
+                <h3>Bug Reports and Feature Requests</h3>
+                <p>When you send a report from the app, we store it with your account so we can work on it and show you our reply. It contains:</p>
                 <ul>
-                    <li><strong>Device Information:</strong> Device type, operating system version</li>
-                    <li><strong>App Usage Data:</strong> Features used, screens viewed (anonymized)</li>
-                    <li><strong>Technical Data:</strong> Crash reports, error logs</li>
+                    <li><strong>Your text:</strong> The title and details you write</li>
+                    <li><strong>A screenshot:</strong> Only if you choose to add one. Please check that it doesn't show anything you want to keep private. Location and camera details are removed from the image</li>
+                    <li><strong>Technical details:</strong> App version, phone model, and operating system version. The app shows you these before you send</li>
                 </ul>
+                <p>These details are sent to us only with a report. Reports are visible to you and to the SmartSplit team, not to your group members.</p>
+
+                <h3>Automatically Processed</h3>
+                <ul>
+                    <li><strong>Connection data:</strong> Like any online service, our server and our network provider (Cloudflare) process your IP address to deliver the service and protect it from abuse</li>
+                    <li><strong>Receipt scanner:</strong> Scanning uses Google ML Kit, which works on your device. Google does not receive your receipt photo or its text, but ML Kit sends Google technical data about how the scanner performs, such as device model, app version, an installation identifier, speed, and error codes</li>
+                    <li><strong>Fonts:</strong> The app may download its fonts from Google Fonts, which receives your IP address when it does</li>
+                </ul>
+                <p>Apart from the scanner data above, we do not use analytics or advertising trackers, and the app does not send us crash reports automatically.</p>
             </div>
         </section>
 
@@ -679,7 +700,7 @@
                         <span class="icon yes">✓</span>
                         <div>
                             <strong>Improve the App</strong>
-                            <p>Analyze usage patterns, fix bugs, optimize performance, develop new features</p>
+                            <p>Use the bug reports and ideas you send us to fix problems and develop new features</p>
                         </div>
                     </li>
                     <li>
@@ -737,7 +758,7 @@
                 </div>
 
                 <div class="highlight-box">
-                    <p><strong>🔒 About Contacts Permission:</strong> When you tap "Choose from Contacts", we request read-only access to display your contact list locally. Only the selected contact's name and phone number are saved as participant info. <strong>Your full contact list is NEVER uploaded to our servers.</strong></p>
+                    <p><strong>🔒 About Contacts Permission:</strong> When you tap "Choose from Contacts", we request read-only access to display your contact list locally. Only the name and phone number of the contact you select are saved, stored on our servers with your friends and groups, and visible to the other members of the group you add them to. <strong>Your full contact list is NEVER uploaded to our servers.</strong></p>
                 </div>
 
                 <h3>Permissions We Do NOT Request</h3>
@@ -814,7 +835,10 @@
                     <li>Account data is retained while your account is active</li>
                     <li>You can delete your account and data at any time</li>
                     <li>Your profile photo is deleted from our server when you remove it, replace it, or delete your account</li>
-                    <li>After deletion request, data is permanently removed within 30 days</li>
+                    <li>Reports and their screenshots are kept until you delete your account</li>
+                    <li>When you delete an expense, a group, or a friend, it disappears from the app for you and your group. A hidden record stays on our server so the deletion can reach every member's device</li>
+                    <li>When you delete your account, your account, profile photo, friends list, reports, and the groups nobody else with an account uses are deleted from our database right away</li>
+                    <li>Groups you share with other registered members stay available to them. Your name is replaced with "Deleted User" and your email and phone number are removed, so their balances still add up</li>
                 </ul>
             </div>
         </section>
@@ -845,8 +869,8 @@
 
                 <h3>We May Share Data</h3>
                 <ul>
-                    <li><strong>Within Groups:</strong> Expense information is visible to group members you invite</li>
-                    <li><strong>Service Providers:</strong> Trusted third-party services for hosting and infrastructure (under strict data protection agreements)</li>
+                    <li><strong>Within Groups:</strong> Expenses, and the name, phone number, and email saved for each member, are visible to the members of that group</li>
+                    <li><strong>Service Providers:</strong> Companies that run our hosting, network protection (Cloudflare), and email delivery, and Google for the receipt scanner and fonts as described above</li>
                     <li><strong>Legal Requirements:</strong> If required by law or to protect our legal rights</li>
                 </ul>
             </div>
@@ -910,8 +934,8 @@
             <div class="section-card contact-card">
                 <h2>📬 Contact Us</h2>
                 <p>Have questions about this Privacy Policy or our data practices?<br>We're here to help.</p>
-                <a href="mailto:privacy@smartsplit.app" class="contact-email">
-                    ✉️ privacy@smartsplit.app
+                <a href="mailto:smartsplit.app@gmail.com" class="contact-email">
+                    ✉️ smartsplit.app@gmail.com
                 </a>
             </div>
         </section>
